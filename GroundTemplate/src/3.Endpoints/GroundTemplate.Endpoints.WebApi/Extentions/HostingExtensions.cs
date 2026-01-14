@@ -5,9 +5,7 @@ using Ground.Endpoints.WebApi.Extentions.ModelBinding;
 using GroundTemplate.Infra.Data.Sql.Commands.Common;
 using Ground.Infra.Data.Sql.Commands.Interceptors;
 using GroundTemplate.Infra.Data.Sql.Queries.Common;
-using Ground.Extensions.Events.PollingPublisher.Dal.Dapper.Extensions.DependencyInjection;
 using Microsoft.AspNetCore.Cors.Infrastructure;
-using Ground.Extensions.Events.Outbox.Dal.EF.Interceptors;
 using Serilog;
 using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 
