@@ -1,7 +1,7 @@
-﻿using Ground.Endpoints.WebApi.Extentions.DependencyInjection;
+﻿using Ground.Endpoints.WebApi.Extensions.DependencyInjection;
 using Microsoft.EntityFrameworkCore;
 using Ground.Extensions.DependencyInjection;
-using Ground.Endpoints.WebApi.Extentions.ModelBinding;
+using Ground.Endpoints.WebApi.Extensions.ModelBinding;
 using GroundTemplate.Infra.Data.Sql.Commands.Common;
 using Ground.Infra.Data.Sql.Commands.Interceptors;
 using GroundTemplate.Infra.Data.Sql.Queries.Common;
@@ -68,7 +68,7 @@ namespace GroundTemplate.Endpoints.WebApi.Extentions
             //CommandDbContext            
             //if you don't need to use OutBox, remove new AddOutBoxEventItemInterceptor() and DbContextNameCommandDbContext must inherit from BaseCommandDbContext
             builder.Services.AddDbContext<DbContextNameCommandDbContext>(c => c.UseSqlServer(configuration.GetConnectionString("CommandDb_ConnectionString"))
-            .AddInterceptors(new SetPersianYeKeInterceptor(), new AddAuditDataInterceptor()));//new AddOutBoxEventItemInterceptor For adding OutboxEventItem without inheriting BasicInfoCommandDbContext from BaseOutBoxCommandDbContext
+            .AddInterceptors(new AddAuditDataInterceptor()));//new AddOutBoxEventItemInterceptor For adding OutboxEventItem without inheriting BasicInfoCommandDbContext from BaseOutBoxCommandDbContext
 
             //QueryDbContext
             builder.Services.AddDbContext<DbContextNameQueryDbContext>(c => c.UseSqlServer(configuration.GetConnectionString("QueryDb_ConnectionString")));
