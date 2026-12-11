@@ -7,17 +7,17 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Ground.Endpoints.WebApi" Version="10.0.0" />
-    <PackageReference Include="Ground.Extensions.Caching.InMemory" Version="10.0.0" />
-    <PackageReference Include="Ground.Extensions.Events.PollingPublisher" Version="10.0.0" />
-    <PackageReference Include="Ground.Extensions.Events.PollingPublisher.Dal.Dapper" Version="10.0.0" />
-    <PackageReference Include="Ground.Extensions.MessageBus.MessageInbox" Version="10.0.0" />
-    <PackageReference Include="Ground.Extensions.MessageBus.MessageInbox.Dal.Dapper" Version="10.0.0" />
-    <PackageReference Include="Ground.Extensions.ObjectMappers.AutoMapper" Version="10.0.0" />
-    <PackageReference Include="Ground.Extensions.Serializers.NewtonSoft" Version="10.0.0" />
-    <PackageReference Include="Ground.Extensions.Translations.Trani" Version="10.0.0" />
-    <PackageReference Include="Ground.Extensions.UsersManagement" Version="10.0.0" />
-    <PackageReference Include="Ground.Utilities.SerilogRegistration" Version="10.0.0" />
+    <PackageReference Include="Ground.Endpoints.WebApi" Version="10.0.2" />
+    <PackageReference Include="Ground.Extensions.Caching.InMemory" Version="10.0.2" />
+    <PackageReference Include="Ground.Extensions.Events.PollingPublisher" Version="10.0.2" />
+    <PackageReference Include="Ground.Extensions.Events.PollingPublisher.Dal.Dapper" Version="10.0.2" />
+    <PackageReference Include="Ground.Extensions.MessageBus.MessageInbox" Version="10.0.2" />
+    <PackageReference Include="Ground.Extensions.MessageBus.MessageInbox.Dal.Dapper" Version="10.0.2" />
+    <PackageReference Include="Ground.Extensions.ObjectMappers.AutoMapper" Version="10.0.2" />
+    <PackageReference Include="Ground.Extensions.Serializers.NewtonSoft" Version="10.0.2" />
+    <PackageReference Include="Ground.Extensions.Translations.Trani" Version="10.0.2" />
+    <PackageReference Include="Ground.Extensions.UsersManagement" Version="10.0.2" />
+    <PackageReference Include="Ground.Utilities.SerilogRegistration" Version="10.0.2" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.5" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.5" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.5">
